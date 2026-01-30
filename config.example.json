@@ -1,0 +1,11 @@
+{
+  "base_url": "https://download.yblhdf.com/0:/",
+  "target_path": "你的目标路径/",
+  "auto_download": false,
+  "headless": false,
+  "max_retries": 3,
+  "retry_delay": 2,
+  "debug": false,
+  "skip_large_files": false,
+  "max_file_size": 100
+}
