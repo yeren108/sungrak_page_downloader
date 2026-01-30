@@ -119,7 +119,7 @@ sungrak_page_downloader/
 
 ```json
 {
-  "target_path": "02.培养同工（李基宅牧师）/上帝的意图/文字/",
+  "target_path": "02.培养同工（xxx牧师）/上帝的意图/文字/",
   "auto_download": true
 }
 ```
